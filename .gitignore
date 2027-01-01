@@ -3,3 +3,10 @@ dist/
 node_modules/
 .wrangler/
 *.tgz
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+.dev.vars
+.claude/settings.local.json
